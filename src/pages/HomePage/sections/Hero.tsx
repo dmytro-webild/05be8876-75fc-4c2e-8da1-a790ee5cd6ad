@@ -26,27 +26,31 @@ type HeroBillboardBrandProps = {
 
 const HeroInline = () => {
   return (
-    <section aria-label="Hero section" className="relative pt-25 pb-20 md:pt-30">
+    <section aria-label="Hero section" className="relative pt-16 pb-10 md:pt-20">
       <HeroBackgroundSlot />
-      <div className="flex flex-col gap-10 md:gap-12 w-content-width mx-auto">
-        <div className="flex flex-col items-end gap-5">
-          <AutoFillText className="w-full font-semibold" paddingY="">{"WEBSITES BUILT FOR HVAC."}</AutoFillText>
+      <div className="flex flex-col gap-6 md:gap-8 w-content-width mx-auto">
+        <div className="flex flex-col items-center text-center gap-4 max-w-4xl mx-auto">
+          <ScrollReveal variant="slide-up" delay={0} className="w-full">
+            <AutoFillText className="w-full font-semibold text-center" paddingY="">{"WEBSITES BUILT FOR HVAC."}</AutoFillText>
+          </ScrollReveal>
 
-          <TextAnimation
-            text={"High-performance websites designed specifically for HVAC companies to build trust and generate more calls."}
-            variant={"fade-blur"}
-            gradientText={false}
-            tag="p"
-            className="w-full md:w-1/2 text-lg md:text-2xl leading-snug text-balance text-right"
-          />
+          <ScrollReveal variant="slide-up" delay={0.15} className="w-full flex justify-center">
+            <TextAnimation
+              text={"High-performance websites designed specifically for HVAC companies to build trust and generate more calls."}
+              variant={"fade-blur"}
+              gradientText={false}
+              tag="p"
+              className="w-full md:w-3/4 text-lg md:text-xl leading-relaxed text-center text-balance text-accent"
+            />
+          </ScrollReveal>
 
-          <div className="flex flex-wrap justify-end gap-3 mt-1 md:mt-2">
+          <ScrollReveal variant="slide-up" delay={0.3} className="flex flex-wrap justify-center gap-3 mt-2">
             <Button text={primaryButton.text} href={primaryButton.href} variant="primary"/>
-            <Button text={secondaryButton.text} href={secondaryButton.href} variant="secondary"animationDelay={0.1} />
-          </div>
+            <Button text={secondaryButton.text} href={secondaryButton.href} variant="secondary" animationDelay={0.1} />
+          </ScrollReveal>
         </div>
 
-        <ScrollReveal variant="slide-up" delay={0.2} className="w-full p-2 xl:p-3 2xl:p-4 card rounded overflow-hidden relative group">
+        <ScrollReveal variant="slide-up" delay={0.4} className="w-full p-2 xl:p-3 2xl:p-4 card rounded overflow-hidden relative group">
           <div className="absolute top-6 left-6 z-10 hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/80 border border-[#00f2ff]/30 backdrop-blur-md text-[#00f2ff] text-xs font-mono">
             <span className="w-2 h-2 rounded-full bg-[#00f2ff] animate-ping" />
             <span>Interactive High-Tech HVAC Web UI</span>
