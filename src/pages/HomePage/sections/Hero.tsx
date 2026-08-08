@@ -94,14 +94,14 @@ const HeroInline = () => {
         </div>
 
         <div className="w-content-width mx-auto mt-8 p-2 card rounded overflow-hidden rotate-x-20 md:hidden">
-          <ImageOrVideo imageSrc={"https://picsum.photos/seed/1326987692/1200/800"} className="aspect-4/5" />
+          <ImageOrVideo imageSrc={"https://picsum.photos/seed/1326987692/1200/800?_wi=1"} className="aspect-4/5" />
         </div>
 
         <motion.div
           style={{ rotateX: rotate, scale }}
           className="w-content-width mx-auto mt-12 2xl:mt-8 p-2 xl:p-3 2xl:p-4 card rounded overflow-hidden hidden md:block"
         >
-          <ImageOrVideo imageSrc={"https://picsum.photos/seed/1326987692/1200/800"} className="aspect-video" />
+          <ImageOrVideo imageSrc={"https://picsum.photos/seed/1326987692/1200/800?_wi=2"} className="aspect-video" />
         </motion.div>
       </div>
     </section>
