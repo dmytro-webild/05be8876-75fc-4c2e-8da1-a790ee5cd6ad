@@ -66,12 +66,11 @@ export default function NavbarCustom({ logo, navItems, ctaButton }: NavbarCustom
           {/* Logo */}
           <a
             href="/"
-            className="group relative flex items-center gap-2 font-bold tracking-wider text-xl text-foreground"
+            className="group relative flex items-center gap-2 font-bold tracking-wider text-2xl text-foreground"
           >
             <span className="bg-gradient-to-r from-foreground via-neutral-200 to-cyan-400 bg-clip-text text-transparent group-hover:to-cyan-300 transition-all">
               {logo}
             </span>
-            <span className="size-1.5 rounded-full bg-cyan-400 animate-pulse" />
           </a>
 
           {/* Desktop Nav Items */}
