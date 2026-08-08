@@ -23,8 +23,8 @@ export default function Layout() {
         <NavbarCustom
       logo="SLATE"
       ctaButton={{
-        text: "Book Call",
-        href: "#contact",
+        text: "Email Us",
+        href: "mailto:slatestuido@gmail.com",
       }}
      navItems={navItems} />
       </SectionErrorBoundary>
