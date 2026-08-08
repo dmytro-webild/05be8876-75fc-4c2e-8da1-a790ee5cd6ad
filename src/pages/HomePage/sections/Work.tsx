@@ -10,48 +10,12 @@ export default function WorkSection(): React.JSX.Element {
     <div id="work" data-section="work">
         <SectionErrorBoundary name="work">
               <FeaturesImageBento
-          tag="Featured Work"
-          title="HVAC Concepts"
-          description="Polished, industry-specific web concepts that drive revenue."
-          items={[
-            {
-              title: "Apex HVAC",
-              description: "High-end residential demo",
-              imageSrc: "http://img.b2bpic.net/free-photo/concentrated-young-colleagues-sitting-office-coworking_171337-17709.jpg",
-            },
-            {
-              title: "Summit Climate",
-              description: "Corporate HVAC demo",
-              imageSrc: "http://img.b2bpic.net/free-photo/view-3d-buttons_23-2149917533.jpg",
-            },
-            {
-              title: "Nexus Heating",
-              description: "Advanced tech demo",
-              imageSrc: "http://img.b2bpic.net/free-photo/ideas-concept-laptop-screen_53876-94888.jpg",
-            },
-            {
-              title: "Apex HVAC",
-              description: "High-end residential demo",
-              imageSrc: "http://img.b2bpic.net/free-photo/business-people-working-laptop_53876-25059.jpg",
-            },
-            {
-              title: "Summit Climate",
-              description: "Corporate HVAC demo",
-              imageSrc: "http://img.b2bpic.net/free-photo/technical-service-man-showing-wooden-toy-car-grey-t-shirt_176474-11162.jpg",
-            },
-            {
-              title: "Nexus Heating",
-              description: "Advanced tech demo",
-              imageSrc: "http://img.b2bpic.net/free-photo/ideas-creation-design-process-icon_53876-132253.jpg",
-            },
-            {
-              title: "Apex HVAC",
-              description: "High-end residential demo",
-              imageSrc: "http://img.b2bpic.net/free-photo/3d-rendering-computer-desk_23-2151004325.jpg",
-            },
-          ]}
-          textAnimation="fade-blur"
-        />
+        tag="Featured Work"
+        title="HVAC Concepts"
+        description="Polished, industry-specific web concepts that drive revenue."
+        items={[{"description":"Custom High-End Residential Platform","title":"Apex HVAC","imageSrc":"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop"},{"title":"Summit Climate","description":"Commercial Climate Architecture Systems","imageSrc":"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format&fit=crop"},{"imageSrc":"https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1200&auto=format&fit=crop","description":"Smart Heating & Cooling Dashboard","title":"Nexus Heating"},{"description":"Bespoke Air Management Experience","title":"Vanguard HVAC","imageSrc":"https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?q=80&w=1200&auto=format&fit=crop"},{"description":"Premium Enterprise Web Platform","title":"Elevate Thermal","imageSrc":"https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?q=80&w=1200&auto=format&fit=crop"},{"imageSrc":"https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1200&auto=format&fit=crop","title":"Aero Precision","description":"Architectural Mechanical Showcase"},{"imageSrc":"https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1200&auto=format&fit=crop","title":"Kinetix Air","description":"Next-Gen HVAC Contracting Portal"}]}
+        textAnimation="fade-blur"
+      />
         </SectionErrorBoundary>
       </div>
   );
