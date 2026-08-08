@@ -90,7 +90,7 @@ const WorkInline = () => {
           </div>
 
           <TextAnimation
-            text={"HVAC Concepts"}
+            text={"Fast Clean Websites"}
             variant={"fade-blur"}
             gradientText={true}
             tag="h2"
@@ -123,9 +123,9 @@ const WorkInline = () => {
                   className="rounded group-hover:scale-105 transition-transform duration-500"
                 />
 
-                <div className="absolute inset-x-5 bottom-5 xl:inset-x-6 xl:bottom-6 2xl:inset-x-7 2xl:bottom-7 flex flex-col text-background">
-                  <span className="text-2xl font-semibold leading-snug truncate">{item.title}</span>
-                  <span className="text-base leading-snug truncate">{item.description}</span>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent p-5 xl:p-6 2xl:p-7 flex flex-col justify-end text-foreground">
+                  <span className="text-2xl font-semibold leading-snug drop-shadow">{item.title}</span>
+                  <span className="text-base leading-snug text-foreground/90 drop-shadow">{item.description}</span>
                 </div>
               </div>
             );
