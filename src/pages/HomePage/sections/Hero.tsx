@@ -45,12 +45,8 @@ const HeroInline = () => {
           </ScrollReveal>
 
           <ScrollReveal variant="slide-up" delay={0.3} className="flex flex-wrap justify-center items-center gap-3 mt-2">
-            <div className="flex items-center gap-3 px-4 py-2 rounded-full card text-sm md:text-base text-foreground font-mono">
-              <span className="text-[#00f2ff]">📞 (800) 555-HVAC</span>
-              <span className="opacity-40">•</span>
-              <a href="mailto:hello@slatehvac.com" className="hover:text-[#00f2ff] transition-colors">hello@slatehvac.com</a>
-            </div>
-            <Button text={secondaryButton.text} href={secondaryButton.href} variant="secondary" animationDelay={0.1} />
+            <Button text="Contact Us" href="mailto:slatestuido@gmail.com" animationDelay={0.1} />
+            <Button text={secondaryButton.text} href={secondaryButton.href} variant="secondary" animationDelay={0.15} />
           </ScrollReveal>
         </div>
 
