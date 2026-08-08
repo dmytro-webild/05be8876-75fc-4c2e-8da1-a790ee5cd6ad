@@ -1,5 +1,5 @@
 import FooterMinimal from '@/components/sections/footer/FooterMinimal';
-import NavbarCentered from '@/components/ui/NavbarCentered';
+import NavbarCustom from '@/components/custom/NavbarCustom';
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 import SiteBackgroundSlot from "@/components/ui/SiteBackgroundSlot";
 import { Instagram, Twitter } from "lucide-react";
@@ -20,7 +20,7 @@ export default function Layout() {
     <StyleProvider buttonVariant="shift" siteBackground="gridDots" heroBackground="gradientBars">
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
-        <NavbarCentered
+        <NavbarCustom
       logo="SLATE"
       ctaButton={{
         text: "Book Call",
