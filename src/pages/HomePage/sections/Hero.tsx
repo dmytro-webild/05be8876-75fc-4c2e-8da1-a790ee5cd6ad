@@ -40,12 +40,16 @@ const HeroInline = () => {
               variant={"fade-blur"}
               gradientText={false}
               tag="p"
-              className="w-full md:w-3/4 text-lg md:text-xl leading-relaxed text-center text-balance text-accent"
+              className="w-full md:w-3/4 text-lg md:text-xl leading-relaxed text-center text-balance text-foreground/80"
             />
           </ScrollReveal>
 
-          <ScrollReveal variant="slide-up" delay={0.3} className="flex flex-wrap justify-center gap-3 mt-2">
-            <Button text={primaryButton.text} href={primaryButton.href} variant="primary"/>
+          <ScrollReveal variant="slide-up" delay={0.3} className="flex flex-wrap justify-center items-center gap-3 mt-2">
+            <div className="flex items-center gap-3 px-4 py-2 rounded-full card text-sm md:text-base text-foreground font-mono">
+              <span className="text-[#00f2ff]">📞 (800) 555-HVAC</span>
+              <span className="opacity-40">•</span>
+              <a href="mailto:hello@slatehvac.com" className="hover:text-[#00f2ff] transition-colors">hello@slatehvac.com</a>
+            </div>
             <Button text={secondaryButton.text} href={secondaryButton.href} variant="secondary" animationDelay={0.1} />
           </ScrollReveal>
         </div>
