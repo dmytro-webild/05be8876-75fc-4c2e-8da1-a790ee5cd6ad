@@ -46,8 +46,12 @@ const HeroInline = () => {
           </div>
         </div>
 
-        <ScrollReveal variant="slide-up" delay={0.2} className="w-full p-2 xl:p-3 2xl:p-4 card rounded overflow-hidden">
-          <ImageOrVideo imageSrc={"https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2000&auto=format&fit=crop"} className="aspect-4/5 md:aspect-video object-cover" />
+        <ScrollReveal variant="slide-up" delay={0.2} className="w-full p-2 xl:p-3 2xl:p-4 card rounded overflow-hidden relative group">
+          <div className="absolute top-6 left-6 z-10 hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/80 border border-[#00f2ff]/30 backdrop-blur-md text-[#00f2ff] text-xs font-mono">
+            <span className="w-2 h-2 rounded-full bg-[#00f2ff] animate-ping" />
+            <span>Interactive High-Tech HVAC Web UI</span>
+          </div>
+          <ImageOrVideo imageSrc={"https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2000&auto=format&fit=crop"} className="aspect-4/5 md:aspect-video object-cover transition-transform duration-700 group-hover:scale-105" />
         </ScrollReveal>
       </div>
     </section>
