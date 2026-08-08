@@ -47,7 +47,7 @@ const HeroInline = () => {
         </div>
 
         <ScrollReveal variant="slide-up" delay={0.2} className="w-full p-2 xl:p-3 2xl:p-4 card rounded overflow-hidden">
-          <ImageOrVideo imageSrc={"http://img.b2bpic.net/free-photo/close-up-ventilation-system_23-2149388966.jpg"} className="aspect-4/5 md:aspect-video" />
+          <ImageOrVideo imageSrc={"https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2000&auto=format&fit=crop"} className="aspect-4/5 md:aspect-video object-cover" />
         </ScrollReveal>
       </div>
     </section>

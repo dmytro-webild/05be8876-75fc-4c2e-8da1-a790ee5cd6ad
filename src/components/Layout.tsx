@@ -8,35 +8,13 @@ import { StyleProvider } from "@/components/ui/StyleProvider";
 
 export default function Layout() {
   const navItems = [
-  {
-    "name": "Why Slate",
-    "href": "#why"
-  },
-  {
-    "name": "Services",
-    "href": "#services"
-  },
-  {
-    "name": "Work",
-    "href": "#work"
-  },
-  {
-    "name": "Process",
-    "href": "#process"
-  },
-  {
-    "name": "Hero",
-    "href": "#hero"
-  },
-  {
-    "name": "Why Hvac",
-    "href": "#why-hvac"
-  },
-  {
-    "name": "Contact",
-    "href": "#contact"
-  }
-];
+    { name: "Why Slate", href: "#why" },
+    { name: "Services", href: "#services" },
+    { name: "Work", href: "#work" },
+    { name: "Process", href: "#process" },
+    { name: "Why HVAC", href: "#why-hvac" },
+    { name: "Contact", href: "#contact" }
+  ];
 
   return (
     <StyleProvider buttonVariant="shift" siteBackground="gridDots" heroBackground="gradientBars">
