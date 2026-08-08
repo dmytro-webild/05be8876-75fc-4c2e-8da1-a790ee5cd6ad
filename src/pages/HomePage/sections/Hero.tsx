@@ -8,11 +8,11 @@ import AutoFillText from "@/components/ui/AutoFillText";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 
 const primaryButton = {
-  text: "Book A Free Strategy Call",
+  text: "Contact Us",
   href: "#contact"
 };
 const secondaryButton = {
-  text: "View Our Work",
+  text: "Details",
   href: "#work"
 };
 
